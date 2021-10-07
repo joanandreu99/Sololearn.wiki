@@ -5,6 +5,11 @@ Foto perfil Sololearn:
 Foto totes les leccions fetes:
 
 ![](https://i.gyazo.com/15365d86d93c44646fe816b37db6831f.png)
+
+Foto certificat:
+
+![](https://i.gyazo.com/ea2ba90843e6615000429a7efb0399d4.png)
+
 Foto de tots els challenges:
 
 ![](https://i.gyazo.com/802affb166006543747ad01354ec03d3.png)
